@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+lifesum_token.txt
+*.mitm
+.DS_Store

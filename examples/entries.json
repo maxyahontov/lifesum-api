@@ -1,0 +1,6 @@
+[
+  {"date": "2026-12-11", "meal": "breakfast", "title": "Cappuccino 300 ml", "calories": 195, "protein": 12, "fat": 10.5, "carbs": 13.5},
+  {"date": "2026-12-11", "meal": "breakfast", "title": "Omelette, 2 eggs", "calories": 220, "protein": 14.5, "fat": 17, "carbs": 1.5},
+  {"date": "2026-12-11", "meal": "lunch", "title": "Chicken thigh, baked, 200 g", "calories": 316, "protein": 33.6, "fat": 20.4, "carbs": 0},
+  {"date": "2026-12-11", "meal": "snack", "title": "Cottage cheese 2.5 %, 100 g", "calories": 75, "protein": 12, "fat": 2.5, "carbs": 1}
+]
